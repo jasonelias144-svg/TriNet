@@ -5,7 +5,7 @@ of every session; update it on your branch at the end. Keep it short and true. -
 
 **What this is:** a small language model built from the founder's three-channel neuron, packaged for Hugging Face; details in README.md
 **State:** active since 2026-11-22
-**Updated:** 2026-11-23 by Claude
+**Updated:** 2026-12-07 UTC by Codex
 
 ## Live
 
@@ -250,6 +250,8 @@ on Hugging Face:
   been repeated here.
 
 ## Log
+
+- 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
 
 <!-- Newest first. One line per session: date, who, what, pull request. -->
 - 2026-11-23 Claude: complex retention, a fast memory that fades and rotates (`experiments/complex_retention.py`, 12 tests), trained on the harder task in six seeds: with its angles drawn from [0, π/10) it fails (37 to 81%); started near zero it learns the task in three seeds of six (99.5 to 99.7%; TriNet four, 99.2 to 99.8%), two stop short and one fails (70.4%), not shown better, and it loses 0.8 to 11.0 points on texts of 260 characters, more than TriNet in every pair of seeds (TriNet at most 2.6); training turns the angles away from zero, but whether the trained model depends on them was not checked; it stays an experiment, off by default; the raw logs kept; after independent review, the timing comparison and two claims corrected, a reference test in complex numbers added (#12)
